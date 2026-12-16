@@ -1,7 +1,11 @@
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - better-sqlite3
-  - esbuild
-  - sharp
+allowBuilds:
+  '@parcel/watcher': true
+  canvas: false
+  esbuild: true
+  sharp: true
+  unrs-resolver: false
 packages:
   - '.'
+overrides:
+  # The published package accidentally depends on its own Windows development link.
+  'scroll-slides@0.3.0>scroll-slides': '-'
