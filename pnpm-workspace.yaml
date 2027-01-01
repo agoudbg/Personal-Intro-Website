@@ -6,6 +6,3 @@ allowBuilds:
   unrs-resolver: false
 packages:
   - '.'
-overrides:
-  # The published package accidentally depends on its own Windows development link.
-  'scroll-slides@0.3.0>scroll-slides': '-'
